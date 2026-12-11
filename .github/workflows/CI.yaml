@@ -19,10 +19,9 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-go@be3c94b385c4f180051c996d336f57a34c397495 # v3
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version: '^1.22'
-          check-latest: true
+          go-version: '1.26.x'
           cache: true
 
       - name: Lint Code Base
@@ -57,10 +56,9 @@ jobs:
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
 
       - name: Set up Go
-        uses: actions/setup-go@be3c94b385c4f180051c996d336f57a34c397495 # v3
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version: '^1.22'
-          check-latest: true
+          go-version: '1.26.x'
           cache: true
 
       - name: Test
