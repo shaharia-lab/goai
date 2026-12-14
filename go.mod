@@ -4,14 +4,14 @@ go 1.26.0
 
 require (
 	github.com/DATA-DOG/go-sqlmock v1.5.2
-	github.com/anthropics/anthropic-sdk-go v0.2.0-beta.4
+	github.com/anthropics/anthropic-sdk-go v0.2.0-alpha.13
 	github.com/aws/aws-sdk-go-v2 v1.41.12
 	github.com/aws/aws-sdk-go-v2/service/bedrockruntime v1.50.6
 	github.com/google/generative-ai-go v0.19.0
 	github.com/google/uuid v1.6.0
 	github.com/lib/pq v1.10.9
 	github.com/mattn/go-sqlite3 v1.14.53
-	github.com/openai/openai-go v0.1.0-beta.11
+	github.com/openai/openai-go v0.1.0-alpha.61
 	github.com/pgvector/pgvector-go v0.2.3
 	github.com/sirupsen/logrus v1.9.4
 	github.com/stretchr/testify v1.12.1
